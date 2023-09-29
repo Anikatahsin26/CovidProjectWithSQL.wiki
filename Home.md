@@ -2,7 +2,7 @@ This Covid-19 project gives a comprehensive analysis of COVID-19 data, focusing 
 
 1. Exploration of COVID-19 Data: Started by examining the raw data from the CovidDeaths and CovidVaccinations tables, ordering them by date.
 
-2.Data Selection for Analysis: I selected specific columns (location, date, total_cases, new_cases, total_deaths, population) for further analysis from the CovidDeaths table.
+2. Data Selection for Analysis: I selected specific columns (location, date, total_cases, new_cases, total_deaths, population) for further analysis from the CovidDeaths table.
 
 3. Data Type Adjustment: Altered the data type of the total_cases column to float to accommodate decimal values.
 
